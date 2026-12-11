@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FoodDrugAI</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="index-page">
+
+    <!-- Background Video -->
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="images/bg.mp4" type="video/mp4">
+    </video>
+
+
+    <!-- Navbar -->
+    <header>
+
+        <div class="logo">
+            <i class="fa-solid fa-flask"></i>
+            <h2>FoodDrugAI</h2>
+        </div>
+
+        <nav>
+
+            <a class="active" href="index.html">
+                <i class="fa-solid fa-wave-square"></i>
+                Prediction
+            </a>
+
+            <a href="comparison.html">
+                <i class="fa-solid fa-code-compare"></i>
+                Compare
+            </a>
+
+            <a href="favorites.html">
+                <i class="fa-regular fa-star"></i>
+                Favorites
+            </a>
+
+            <a href="history.html">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                History
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About System
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Left Card -->
+        <div class="card">
+
+            <h2>
+                <i class="fa-solid fa-wave-square"></i>
+                New Prediction
+            </h2>
+
+            <p>
+                Analyze potential interactions between medications
+                and dietary components.
+            </p>
+
+
+            <!-- Medicine Input -->
+            <label for="medicine">Medication</label>
+
+            <input
+                type="text"
+                id="medicine"
+                placeholder="Drug..."
+            >
+
+
+            <!-- Food Input -->
+            <label for="food">Dietary Component</label>
+            
+            <input
+                type="text"
+                id="food"
+                placeholder="Food..."
+            >
+
+
+            <!-- Predict Button -->
+            <button id="predictBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Predict Interaction
+            </button>
+
+        </div>
+
+
+        <!-- Right Result Card -->
+        <div class="result" id="result">
+
+            <div class="center">
+
+                <div class="icon">
+                    <i class="fa-solid fa-flask"></i>
+                </div>
+
+                <h2>Awaiting Prediction</h2>
+
+                <p>
+                    Enter a medication and dietary component
+                    to analyze their potential interaction.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+
+        FoodDrugAI Clinical Decision Support.<br>
+        For educational and research purposes only.
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="index.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,592 @@
+/* ===========================
+   INDEX PAGE
+=========================== */
+/* Background Video */
+#bg-video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+
+/* Body */
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Navbar */
+header{
+    width:90%;
+    margin:20px auto;
+    padding:12px 25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(6px);
+    border-radius:15px;
+    border:1px solid rgba(255,255,255,.15);
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    padding:8px 15px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+nav a:hover,
+nav .active{
+    background:#2d7df6;
+}
+
+/* Main Layout */
+.container{
+    width:70%;
+    margin:30px auto;
+    display:grid;
+    grid-template-columns:400px 1fr;
+    gap:25px;
+}
+
+/* Glass Cards */
+.card,
+.result{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(6px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,.25);
+}
+
+/* Left Card */
+.card{
+    height:fit-content;
+}
+
+/* Inputs */
+.card input{
+    width:93%;
+    height:42px;
+    margin-top:8px;
+    margin-bottom:15px;
+    border:none;
+    outline:none;
+    border-radius:8px;
+    padding:0 12px;
+    background:rgba(255,255,255,.12);
+    color:#fff;
+}
+
+.card input::placeholder{
+    color:#ddd;
+}
+
+/* Button */
+.card button{
+    width:100%;
+    height:45px;
+    border:none;
+    border-radius:10px;
+    background:#2d7df6;
+    color:#fff;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.card button:hover{
+    background:#1565d8;
+}
+
+/* Result Box */
+.result{
+    min-height:100px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.icon{
+    width:70px;
+    height:70px;
+    margin:auto;
+    border-radius:50%;
+    background:rgba(45,125,246,.2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.icon i{
+    font-size:30px;
+    color:#2d7df6;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    margin:25px;
+    color:#fff;
+}
+/* ===========================
+   COMPARISON PAGE
+=========================== */
+
+
+.comparison-page .heading{
+    width:70%;
+    margin:20px auto;
+}
+
+.comparison-page .heading h1{
+    font-size:34px;
+    margin:0;
+    color:#fff;
+}
+
+.comparison-page .heading p{
+    margin-top:8px;
+    color:#d9d9d9;
+    font-size:14px;
+}
+
+.comparison-page .container{
+    width:70%;
+    margin:20px auto;
+    display:grid;
+    grid-template-columns:320px 1fr;
+    gap:18px;
+}
+
+/* Left Box */
+
+.comparison-page .card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(5px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:15px;
+    padding:20px;
+}
+
+.comparison-page .card h2{
+    margin-bottom:5px;
+}
+
+.comparison-page .card p{
+    margin-bottom:18px;
+    color:#ddd;
+}
+
+.comparison-page .card label{
+    display:block;
+    margin:12px 0 6px;
+    font-size:16px;
+}
+
+/* Input */
+
+.comparison-page .input-box{
+    display:flex;
+    align-items:center;
+    background:rgba(255,255,255,.10);
+    border-radius:8px;
+    padding:0 10px;
+    height:42px;
+    margin-bottom:10px;
+}
+
+.comparison-page .input-box i{
+    color:#9dd4ff;
+}
+
+.comparison-page .input-box input{
+    width:100%;
+    background:transparent;
+    border:none;
+    outline:none;
+    color:white;
+    padding-left:10px;
+}
+
+.comparison-page .input-box input::placeholder{
+    color:#ddd;
+}
+
+/* Food Row */
+
+.comparison-page .food-box{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:8px;
+}
+
+.comparison-page .food-box span{
+    font-size:24px;
+    color:#ff5a5a;
+    cursor:pointer;
+}
+
+/* Buttons */
+
+.comparison-page .add-btn,
+.comparison-page .compare-btn{
+
+    width:100%;
+    height:42px;
+    border:none;
+    border-radius:8px;
+    margin-top:10px;
+    color:white;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.comparison-page .add-btn{
+    background:#2d7df6;
+}
+
+.comparison-page .compare-btn{
+    background:#1565d8;
+}
+
+/* Right Box */
+
+.comparison-page .result{
+
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(5px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:15px;
+    min-height:470px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+/* Circle */
+
+.comparison-page .circle{
+
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    background:rgba(255,255,255,.15);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin:auto auto 20px;
+}
+
+.comparison-page .circle i{
+    font-size:34px;
+    color:#4db7ff;
+}
+
+.comparison-page .center h2{
+    margin:10px 0;
+}
+
+.comparison-page .center p{
+    color:#ddd;
+    line-height:24px;
+}
+/* ===========================
+   FAVORITES PAGE
+=========================== */
+
+
+.favorites-page .heading {
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto 30px auto;
+
+    text-align: left;
+}
+
+.favorites-page .heading h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.favorites-page .heading h1 i {
+    margin-right: 10px;
+}
+
+.favorites-page .heading p {
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+
+/* ================= FAVORITES CONTAINER ================= */
+
+.favorites-container {
+    width: 85%;
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+
+    padding-bottom: 50px;
+}
+
+
+/* ================= FAVORITE CARD ================= */
+
+.favorite-card {
+    width: 100%;
+    min-height: 120px;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    transition: 0.3s;
+}
+
+
+/* ================= HOVER EFFECT ================= */
+
+.favorite-card:hover {
+    transform: translateY(-5px);
+
+    background: rgba(255, 255, 255, 0.18);
+}
+
+
+/* ================= PLACEHOLDER LINES ================= */
+
+.favorite-card .line {
+    height: 14px;
+
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.25);
+}
+
+
+.favorite-card .line.short {
+    width: 35%;
+}
+
+
+.favorite-card .line.long {
+    width: 80%;
+}
+
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (max-width: 600px) {
+
+    .favorites-container {
+        width: 90%;
+    }
+
+    .favorites-page .heading h1 {
+        font-size: 26px;
+    }
+
+    .favorite-card {
+        min-height: 100px;
+        padding: 20px;
+    }
+
+}
+/* ===========================
+   HISTORY PAGE
+=========================== */
+
+.history-page .heading {
+    width: 85%;
+    max-width: 900px;
+
+    margin: 40px auto 30px auto;
+
+    text-align: left;
+}
+
+.history-page .heading h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.history-page .heading h1 i {
+    margin-right: 10px;
+}
+
+.history-page .heading p {
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+
+/* ===========================
+   HISTORY CONTAINER
+=========================== */
+
+.history-container {
+    width: 85%;
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+
+    padding-bottom: 50px;
+}
+
+
+/* ===========================
+   HISTORY CARD
+=========================== */
+
+.history-card {
+    width: 100%;
+    min-height: 120px;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: flex-start;
+    text-align: left;
+
+    gap: 12px;
+
+    transition: 0.3s;
+}
+
+
+/* ===========================
+   HISTORY CARD HOVER
+=========================== */
+
+.history-card:hover {
+    transform: translateY(-5px);
+
+    background: rgba(255, 255, 255, 0.18);
+}
+
+
+/* ===========================
+   HISTORY CONTENT
+=========================== */
+
+.history-card h2,
+.history-card h3,
+.history-card p {
+    margin: 0;
+
+    text-align: left;
+}
+
+.history-card h2 {
+    font-size: 22px;
+}
+
+.history-card h3 {
+    font-size: 18px;
+}
+
+.history-card p {
+    font-size: 15px;
+
+    line-height: 1.6;
+}
+
+
+/* ===========================
+   EMPTY HISTORY
+=========================== */
+
+.empty-history {
+    text-align: center;
+
+    align-items: center;
+}
+
+.empty-history h2,
+.empty-history p {
+    text-align: center;
+}
+
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+@media (max-width: 600px) {
+
+    .history-page .heading {
+        width: 90%;
+    }
+
+    .history-page .heading h1 {
+        font-size: 26px;
+    }
+
+    .history-container {
+        width: 90%;
+    }
+
+    .history-card {
+        min-height: 100px;
+
+        padding: 20px;
+    }
+
+}

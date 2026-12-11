@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FoodDrugAI - Compare</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body class="comparison-page">
+
+    <!-- Background Video -->
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="images/bg.mp4" type="video/mp4">
+    </video>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-flask"></i>
+
+            <h2>FoodDrugAI</h2>
+
+        </div>
+
+
+        <nav>
+
+            <a href="index.html">
+
+                <i class="fa-solid fa-wave-square"></i>
+
+                Prediction
+
+            </a>
+
+
+            <a class="active" href="comparison.html">
+
+                <i class="fa-solid fa-code-compare"></i>
+
+                Compare
+
+            </a>
+
+
+            <a href="favorites.html">
+
+                <i class="fa-regular fa-star"></i>
+
+                Favorites
+
+            </a>
+
+
+            <a href="history.html">
+
+                <i class="fa-solid fa-clock-rotate-left"></i>
+
+                History
+
+            </a>
+
+
+            <a href="about.html">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                About System
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= TITLE ================= -->
+
+    <section class="heading">
+
+        <h1>
+
+            <i class="fa-solid fa-code-compare"></i>
+
+            Interaction Comparison
+
+        </h1>
+
+    </section>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <div class="container">
+
+
+        <!-- LEFT CARD -->
+
+        <div class="card">
+
+            <h2>Set Up Comparison</h2>
+
+
+            <!-- ================= MEDICATIONS ================= -->
+
+            <label>Medications</label>
+
+
+            <div id="drugContainer">
+
+
+                <!-- Drug 1 -->
+
+                <div class="drug-box">
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-pills"></i>
+
+                        <input
+                            type="text"
+                            class="drug-input"
+                            placeholder="Drug 1..."
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- Drug 2 -->
+
+                <div class="drug-box">
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-pills"></i>
+
+                        <input
+                            type="text"
+                            class="drug-input"
+                            placeholder="Drug 2..."
+                        >
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- ADD DRUG BUTTON -->
+
+            <button
+                type="button"
+                class="add-btn"
+                id="addDrugBtn"
+            >
+
+                <i class="fa-solid fa-plus"></i>
+
+                Add Drug
+
+            </button>
+
+
+            <!-- ================= FOODS ================= -->
+
+            <label>Dietary Components</label>
+
+
+            <div id="foodContainer">
+
+
+                <!-- Food 1 -->
+
+                <div class="food-box">
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input
+                            type="text"
+                            class="food-input"
+                            placeholder="Food 1..."
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- Food 2 -->
+
+                <div class="food-box">
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input
+                            type="text"
+                            class="food-input"
+                            placeholder="Food 2..."
+                        >
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- ADD FOOD BUTTON -->
+
+            <button
+                type="button"
+                class="add-btn"
+                id="addFoodBtn"
+            >
+
+                <i class="fa-solid fa-plus"></i>
+
+                Add Food
+
+            </button>
+
+
+            <!-- COMPARE BUTTON -->
+
+            <button
+                type="button"
+                class="compare-btn"
+                id="compareBtn"
+            >
+
+                <i class="fa-solid fa-code-compare"></i>
+
+                Compare All
+
+            </button>
+
+
+        </div>
+
+
+        <!-- ================= RIGHT RESULT ================= -->
+
+        <div class="result" id="comparisonResult">
+
+            <div class="center">
+
+
+                <div class="circle">
+
+                    <i class="fa-solid fa-code-compare"></i>
+
+                </div>
+
+
+                <h2>No comparison yet</h2>
+
+
+                <p>
+
+                    Add one or more drugs and one or more foods,
+                    then click Compare All.
+
+                </p>
+
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        FoodDrugAI Clinical Decision Support.<br>
+
+        For educational and research purposes only.
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="comparison.js"></script>
+
+</body>
+
+</html>

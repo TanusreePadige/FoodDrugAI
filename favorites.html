@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodDrugAI - Favorites</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="favorites-page">
+<video autoplay muted loop playsinline id="bg-video">
+    <source src="images/bg.mp4" type="video/mp4">
+</video>
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <div class="logo">
+            <i class="fa-solid fa-flask"></i>
+            <h2>FoodDrugAI</h2>
+        </div>
+
+        <nav>
+
+            <a href="index.html">
+                <i class="fa-solid fa-wave-square"></i>
+                Prediction
+            </a>
+
+            <a href="comparison.html">
+                <i class="fa-solid fa-code-compare"></i>
+                Compare
+            </a>
+
+            <a class="active" href="favorites.html">
+                <i class="fa-solid fa-star"></i>
+                Favorites
+            </a>
+
+            <a href="history.html">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                History
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-circle-info"></i>
+                About System
+            </a>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= PAGE TITLE ================= -->
+
+    <section class="heading">
+
+        <h1>
+            <i class="fa-solid fa-star"></i>
+            Saved Favorites
+        </h1>
+
+        <p>
+            Starred predictions you want to revisit
+        </p>
+
+    </section>
+
+    <!-- ================= FAVORITES ================= -->
+
+    <div class="favorites-container">
+
+        <div class="favorite-card">
+
+            <div class="line short"></div>
+
+            <div class="line long"></div>
+
+        </div>
+
+        <div class="favorite-card">
+
+            <div class="line short"></div>
+
+            <div class="line long"></div>
+
+        </div>
+
+        <div class="favorite-card">
+
+            <div class="line short"></div>
+
+            <div class="line long"></div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        FoodDrugAI Clinical Decision Support.<Br>
+        For educational and research purposes only.
+
+    </footer>
+    <script src="favorites.js"></script>
+</body>
+
+</html>
