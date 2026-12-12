@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FoodDrugAI - History</title>
+
+    <link rel="stylesheet" href="history.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="history-page">
+
+    <!-- Background -->
+    <video class="background-video" autoplay muted loop playsinline>
+        <source src="images/bg.mp4" type="video/mp4">
+    </video>
+
+    <div class="video-overlay"></div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="brand">
+            <img class="logo" src="images/logo.png" alt="FoodDrugAI">
+            <div class="brand-text">FoodDrugAI</div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Prediction</a>
+            <a href="comparison.html">Comparison</a>
+            <a href="favorites.html">Favorites</a>
+            <a class="active" href="history.html">History</a>
+            <a href="about.html">About</a>
+        </nav>
+
+    </header>
+
+    <!-- Page Heading -->
+    <section class="heading">
+        <h1>Prediction history</h1>
+        <p>Keep track of your previous food and medicine interaction checks.</p>
+    </section>
+
+    <!-- History Box -->
+    <main class="history-container" id="historyContainer">
+
+        <div class="history-empty">
+
+            <div class="history-circle">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+            </div>
+
+            <h2>No history yet</h2>
+
+            <p>Your previous interaction checks will appear here.</p>
+
+        </div>
+
+    </main>
+
+    <!-- Footer 
+    <footer class="history-footer">
+        FoodDrugAI Clinical Decision Support.<br>
+        For educational and research purposes only.
+    </footer>-->
+
+    <script src="history.js"></script>
+
+</body>
+</html>

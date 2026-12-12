@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FoodDrugAI - Favorites</title>
+
+    <link rel="stylesheet" href="favorites.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="favorites-page">
+
+    <!-- BACKGROUND VIDEO -->
+    <video class="background-video" autoplay muted loop playsinline>
+        <source src="images/bg.mp4" type="video/mp4">
+    </video>
+
+    <div class="video-overlay"></div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="brand">
+            <img class="logo" src="images/logo.png" alt="FoodDrugAI">
+            <div class="brand-text">FoodDrugAI</div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Prediction</a>
+            <a href="comparison.html">Comparison</a>
+            <a class="active" href="favorites.html">Favorites</a>
+            <a href="history.html">History</a>
+            <a href="about.html">About</a>
+        </nav>
+
+    </header>
+
+    <!-- PAGE HEADING -->
+    <section class="heading">
+
+        <h1>Saved Favorites</h1>
+
+        <p>
+            Starred predictions you want to revisit.
+        </p>
+
+    </section>
+
+    <!-- FAVORITES -->
+    <main class="favorites-container" id="favoritesContainer">
+
+        <div class="favorites-empty">
+
+            <div class="favorites-circle">
+                <i class="fa-regular fa-star"></i>
+            </div>
+
+            <h2>No favorites yet</h2>
+
+            <p>
+                Your saved predictions will appear here.
+                Add predictions to your favorites to revisit them anytime.
+            </p>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <!--<footer class="favorites-footer">
+        FoodDrugAI Clinical Decision Support.
+        For educational and research purposes only.
+    </footer>-->
+
+    <script src="favorites.js"></script>
+
+</body>
+</html>

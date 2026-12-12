@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FoodDrugAI - Comparison</title>
+
+    <link rel="stylesheet" href="comparison.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="comparison-page">
+
+    <!-- BACKGROUND VIDEO -->
+    <video class="background-video" autoplay muted loop playsinline>
+        <source src="images/bg.mp4" type="video/mp4">
+    </video>
+
+    <div class="video-overlay"></div>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <div class="brand">
+            <img class="logo" src="images/logo.png" alt="FoodDrugAI">
+            <div class="brand-text">FoodDrugAI</div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Prediction</a>
+            <a class="active" href="comparison.html">Comparison</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="history.html">History</a>
+            <a href="about.html">About</a>
+        </nav>
+
+    </header>
+
+    <!-- PAGE HEADING -->
+    <section class="heading">
+
+        <h1>Interaction Comparison</h1>
+
+        <p>
+            Compare medicines and dietary components to understand
+            their possible interactions.
+        </p>
+
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <!-- LEFT INPUT CARD -->
+        <section class="card">
+
+            <div class="card-heading">
+
+                <span class="section-label">
+                    INTERACTION CHECKER
+                </span>
+
+                <h2>Set Up Comparison</h2>
+
+            </div>
+
+            <!-- MEDICATIONS -->
+            <label class="field-title">
+                Medicine Name
+            </label>
+
+            <div id="drugContainer">
+
+                <div class="drug-box">
+                    <div class="input-box">
+                        <input
+                            type="text"
+                            class="drug-input"
+                            placeholder="Drug 1..."
+                        >
+                    </div>
+                </div>
+
+                <div class="drug-box">
+                    <div class="input-box">
+                        <input
+                            type="text"
+                            class="drug-input"
+                            placeholder="Drug 2..."
+                        >
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ADD DRUG BUTTON -->
+            <button
+                type="button"
+                class="add-btn"
+                id="addDrugBtn">
+
+                <i class="fa-solid fa-plus"></i>
+                Add Drug
+
+            </button>
+
+            <!-- DIETARY COMPONENTS -->
+            <label class="field-title food-label">
+                Food Name
+            </label>
+
+            <div id="foodContainer">
+
+                <div class="food-box">
+                    <div class="input-box">
+                        <input
+                            type="text"
+                            class="food-input"
+                            placeholder="Food 1..."
+                        >
+                    </div>
+                </div>
+
+                <div class="food-box">
+                    <div class="input-box">
+                        <input
+                            type="text"
+                            class="food-input"
+                            placeholder="Food 2..."
+                        >
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ADD FOOD BUTTON -->
+            <button
+                type="button"
+                class="add-btn"
+                id="addFoodBtn">
+
+                <i class="fa-solid fa-plus"></i>
+                Add Food
+
+            </button>
+
+            <!-- COMPARE BUTTON -->
+            <button
+                type="button"
+                class="compare-btn"
+                id="compareBtn">
+
+                <i class="fa-solid fa-code-compare"></i>
+                Compare All
+
+            </button>
+
+            <p class="helper-text">
+                Enter a medicine and food to analyze their possible interaction.
+            </p>
+
+        </section>
+
+        <!-- RIGHT RESULT CARD -->
+        <section class="result" id="comparisonResult">
+
+            <div class="result-heading">
+                COMPARISON RESULTS
+            </div>
+
+            <div class="center">
+
+                <div class="circle">
+                    <i class="fa-solid fa-code-compare"></i>
+                </div>
+
+                <h2>No comparison yet</h2>
+
+                <p>
+                    Add one or more drugs and one or more foods,
+                    then click Compare All to view the interaction
+                    analysis here.
+                </p>
+
+                <div class="result-indicator">
+                    <span></span>
+                    Waiting for comparison
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="comparison.js"></script>
+
+</body>
+</html>

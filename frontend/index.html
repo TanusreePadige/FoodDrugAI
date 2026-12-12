@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FoodDrugAI - Food and Medicine Interaction</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND VIDEO -->
+    <video class="background-video" autoplay muted loop playsinline>
+        <source src="images/bg.mp4" type="video/mp4">
+    </video>
+
+    <div class="video-overlay"></div>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+
+        <div class="brand">
+            <img
+                src="images/logo.png"
+                alt="FoodDrugAI Logo"
+                class="logo">
+
+            <span class="brand-text">FoodDrugAI</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html" class="active">Prediction</a>
+            <a href="comparison.html">Comparison</a>
+            <a href="favorites.html">Favorites</a>
+            <a href="history.html">History</a>
+            <a href="about.html">About</a>
+        </div>
+
+    </nav>
+
+    <!-- MAIN HERO SECTION -->
+    <main class="hero">
+
+        <div class="eyebrow">
+            FOOD AND MEDICINE INTERACTION ANALYSIS
+        </div>
+
+        <h1>
+            Understand Your
+            <span>Food & Medicine</span>
+            Interactions
+        </h1>
+
+        <p>
+            Explore potential interactions between the food you consume
+            and the medicines you take with FoodDrugAI.
+        </p>
+
+        <!-- TWO-CARD LAYOUT -->
+        <section class="prediction-layout">
+
+            <!-- LEFT INPUT CARD -->
+            <div class="checker-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="section-label">
+                            INTERACTION CHECKER
+                        </span>
+
+                        <h2>Check an interaction</h2>
+                    </div>
+                </div>
+
+                <!-- MEDICINE INPUT -->
+                <div class="input-group">
+                    <label for="medicine">Medicine Name</label>
+
+                    <input
+                        type="text"
+                        id="medicine"
+                        placeholder="Drug...">
+                </div>
+
+                <!-- FOOD INPUT -->
+                <div class="input-group">
+                    <label for="food">Food Name</label>
+
+                    <input
+                        type="text"
+                        id="food"
+                        placeholder="Food...">
+                </div>
+
+                <!-- PREDICTION BUTTON -->
+                <button
+                    id="predictBtn"
+                    class="predict-button">
+
+                    Check Interaction
+
+                </button>
+
+                <p class="helper-text">
+                    Enter a medicine and food to analyze their possible interaction.
+                </p>
+
+            </div>
+
+            <!-- RIGHT PREDICTION RESULT CARD -->
+            <div id="resultBox" class="result-box">
+
+                <div class="result-heading">
+                    PREDICTION RESULTS
+                </div>
+
+                <!-- EMPTY STATE -->
+                <div class="prediction-empty-state" id="predictionEmptyState">
+
+                    <div class="circle">
+                        <i class="fa-solid fa-stethoscope"></i>
+                    </div>
+
+                    <h2>No prediction yet</h2>
+
+                    <p>
+                        Enter a medicine and food, then click Check Interaction
+                        to view the interaction analysis here.
+                    </p>
+
+                    <div class="result-indicator">
+                        <span></span>
+                        Waiting for prediction
+                    </div>
+
+                </div>
+
+                <!-- ACTUAL PREDICTION RESULT -->
+                <div class="prediction-content" id="predictionContent">
+
+                    <h3 id="resultStatus" class="result-status"></h3>
+
+                    <p id="resultReason" class="result-reason"></p>
+
+                    <p id="resultRecommendation" class="result-recommendation"></p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="index.js"></script>
+
+</body>
+</html>
